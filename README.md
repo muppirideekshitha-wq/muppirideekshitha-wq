@@ -1,9 +1,9 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Deekshitha%20Chowdary&fontSize=40&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=12,20,24&height=220&section=header&text=Muppiri%20Deekshitha%20Chowdary&fontSize=35&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Software%20Engineering%20Student&descAlignY=60"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A5CF6&center=true&vCenter=true&width=650&lines=Hi+%F0%9F%91%8B+I'm+Deekshitha+Chowdary;Software+Engineering+Student;AI+%26+ML+Enthusiast;Java+%26+Python+Developer;Always+Learning+New+Things" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=8A5CF6&center=true&vCenter=true&width=700&lines=Hi+%F0%9F%91%8B+I'm+Muppiri+Deekshitha+Chowdary;Software+Engineering+Student;AI+%26+ML+Enthusiast;Java+%26+Python+Developer;Always+Learning+New+Things"/>
 
 </div>
 
