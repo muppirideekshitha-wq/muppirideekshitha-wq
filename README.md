@@ -49,91 +49,81 @@
 
 ---
 
+
 ## 🛠️ Technical Skills
 
 ### 💻 Programming Languages
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white" />
-<img src="https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white" />
-<img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
-<img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white" />
+![Java](https://img.shields.io/badge/JAVA-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
+![Python](https://img.shields.io/badge/PYTHON-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black)
 
 </div>
 
-### 🌐 Web Development
+### 🌐 Web Technologies
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white" />
-<img src="https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white" />
-<img src="https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black" />
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JAVASCRIPT-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
 
 </div>
 
-### 🤖 Artificial Intelligence & Machine Learning
+### 📱 Application Development
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/MACHINE_LEARNING-FF6F00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/DEEP_LEARNING-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/TENSORFLOW-FF6F00?style=for-the-badge&logo=tensorflow&logoColor=white" />
-<img src="https://img.shields.io/badge/PYTORCH-EE4C2C?style=for-the-badge&logo=pytorch&logoColor=white" />
+![Application Design](https://img.shields.io/badge/Application_Design-8A2BE2?style=for-the-badge)
+![API Integration](https://img.shields.io/badge/API_Integration-009688?style=for-the-badge)
+![Frontend](https://img.shields.io/badge/Frontend_Development-1572B6?style=for-the-badge)
+![Backend](https://img.shields.io/badge/Backend_Concepts-6A1B9A?style=for-the-badge)
 
 </div>
 
-### 🧠 Generative AI & LLMs
+### ☁️ Cloud Computing
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GENERATIVE_AI-8A2BE2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/LLMs-6A1B9A?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PROMPT_ENGINEERING-BA55D3?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OPENAI-412991?style=for-the-badge&logo=openai&logoColor=white" />
+![Cloud Computing](https://img.shields.io/badge/CLOUD_COMPUTING-FF9900?style=for-the-badge&logo=icloud&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
 
 </div>
 
-### 🎨 UI/UX Design
+### 🗄️ Database
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/FIGMA-F24E1E?style=for-the-badge&logo=figma&logoColor=white" />
-<img src="https://img.shields.io/badge/CANVA-00C4CC?style=for-the-badge&logo=canva&logoColor=white" />
+![SQL](https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white)
+![DBMS](https://img.shields.io/badge/DBMS-4479A1?style=for-the-badge)
 
 </div>
 
-### 🔧 Developer Tools & Platforms
+### 🧠 Core Computer Science
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white" />
-<img src="https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white" />
-<img src="https://img.shields.io/badge/VS_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" />
-<img src="https://img.shields.io/badge/INTELLIJ-000000?style=for-the-badge&logo=intellijidea&logoColor=white" />
+![DSA](https://img.shields.io/badge/DATA_STRUCTURES_%26_ALGORITHMS-6366F1?style=for-the-badge)
+![OOP](https://img.shields.io/badge/OBJECT_ORIENTED_PROGRAMMING-007ACC?style=for-the-badge)
+![OS](https://img.shields.io/badge/OPERATING_SYSTEMS-008080?style=for-the-badge)
+![CN](https://img.shields.io/badge/COMPUTER_NETWORKS-FF8C00?style=for-the-badge)
+![Software Engineering](https://img.shields.io/badge/SOFTWARE_ENGINEERING-8A2BE2?style=for-the-badge)
 
 </div>
 
-### 📊 Data & Analytics
+### 🔧 Development Tools
 
 <div align="center">
 
-<img src="https://img.shields.io/badge/POWER_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black" />
-<img src="https://img.shields.io/badge/EXCEL-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white" />
+![Git](https://img.shields.io/badge/GIT-F05032?style=for-the-badge&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/VISUAL_STUDIO_CODE-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white)
+![Arduino IDE](https://img.shields.io/badge/ARDUINO_IDE-00979D?style=for-the-badge&logo=arduino&logoColor=white)
 
 </div>
 
-### 🌱 Development Concepts
-
-<div align="center">
-
-<img src="https://img.shields.io/badge/DSA-6366F1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/OOP-007ACC?style=for-the-badge" />
-<img src="https://img.shields.io/badge/PROBLEM_SOLVING-FF8C00?style=for-the-badge" />
-<img src="https://img.shields.io/badge/SOFTWARE_DEVELOPMENT-008080?style=for-the-badge" />
-
-</div>
 
 ---
 
